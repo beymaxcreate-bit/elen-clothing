@@ -1,0 +1,22 @@
+{
+  "name": "elan",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ÉLAN — a premium editorial fashion concept by LOMOS",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173"
+  },
+  "dependencies": {
+    "framer-motion": "^15.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.1"
+  }
+}
